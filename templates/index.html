@@ -1,0 +1,33 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursors Gym - Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <h1 class="logo">Cursors Gym</h1>
+                <ul class="nav-links">
+                    <li><a href="{{ url_for('home') }}">Home</a></li>
+                    <li><a href="{{ url_for('about') }}">About</a></li>
+                    <li><a href="{{ url_for('membership') }}">Membership</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h2>Dominate Your Limits at Cursors Gym</h2>
+            <p>In the heart of elite fitness, Cursors delivers precision-engineered workouts for those who demand excellence. Our European-inspired approach combines cutting-edge equipment, rigorous training, and a brotherhood of champions. Forge your strength—join the discipline.</p>
+            <a href="{{ url_for('membership') }}" class="cta-button">Claim Your Power</a>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 Cursors Gym. Unleash the Champion Within.</p>
+    </footer>
+</body>
+</html>

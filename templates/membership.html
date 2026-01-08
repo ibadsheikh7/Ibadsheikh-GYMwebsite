@@ -1,0 +1,62 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursors Gym - Membership</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <h1 class="logo">Cursors Gym</h1>
+                <ul class="nav-links">
+                    <li><a href="{{ url_for('home') }}">Home</a></li>
+                    <li><a href="{{ url_for('about') }}">About</a></li>
+                    <li><a href="{{ url_for('membership') }}">Membership</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="content">
+            <h2>Membership Tiers: Forge Your Path</h2>
+            <div class="plans">
+                <div class="plan">
+                    <h3>Warrior Tier</h3>
+                    <p>€29/month</p>
+                    <ul>
+                        <li>Full access to elite equipment</li>
+                        <li>24/7 fortress entry</li>
+                        <li>Secure gear storage</li>
+                    </ul>
+                </div>
+                <div class="plan">
+                    <h3>Champion Tier</h3>
+                    <p>€49/month</p>
+                    <ul>
+                        <li>All Warrior privileges</li>
+                        <li>Unlimited tactical group classes</li>
+                        <li>Monthly elite coaching session</li>
+                    </ul>
+                </div>
+                <div class="plan">
+                    <h3>Legend Tier</h3>
+                    <p>€79/month</p>
+                    <ul>
+                        <li>All Champion features</li>
+                        <li>Weekly personalized training</li>
+                        <li>Strategic nutrition guidance</li>
+                        <li>Priority arena booking</li>
+                    </ul>
+                </div>
+            </div>
+            <p>Enlist now and command your transformation.</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 Cursors Gym. Unleash the Champion Within.</p>
+    </footer>
+</body>
+</html>
